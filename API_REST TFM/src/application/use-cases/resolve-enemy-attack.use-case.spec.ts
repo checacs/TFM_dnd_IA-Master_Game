@@ -62,7 +62,7 @@ function gameInCombat(allPlayersActed: boolean): { game: Game; zombieId: string 
   game.launch('host-1');
   game.startEncounter({
     enemies: [{
-      instanceId: 'z1', enemyRefId: 'zombie', name: 'Zombie', currentHp: 22, ac: 8, conditions: [], position: null,
+      instanceId: 'z1', enemyRefId: 'zombie', name: 'Zombie', currentHp: 22, ac: 8, conditions: [],
     }],
   });
   game.claimTurn('char-1');
